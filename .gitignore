@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# .gitignore — SudokuSolver (C++17)
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Build output directories
+build/
+bin/
+
+# Compiled object files / binaries
+*.o
+*.obj
+*.exe
+*.out
+
+# CMake-generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
